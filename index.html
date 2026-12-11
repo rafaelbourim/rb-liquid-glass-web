@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0d0c0b">
+<meta name="description" content="An interactive study in optical glass by Rafael Bourim.">
+<title>RB Liquid Glass</title>
+<link rel="icon" href="assets/rb.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/lab.css">
+<script src="assets/analytic.js" defer></script>
+<script src="assets/lab.js" defer></script>
+</head>
+<body>
+<header class="mast">
+    <a class="brand" href="./" data-i18n-aria="brand" aria-label="RB Liquid Glass"><img width="37" height="37" src="assets/rb.svg" alt=""><span>Rafael Bourim</span></a>
+    <span class="index" data-i18n="index">INTERFACE STUDY · 01</span>
+    <div class="mast-tools"><a class="source" data-i18n-aria="repo" aria-label="GitHub repository" href="https://github.com/rafaelbourim/rb-liquid-glass-web">GitHub ↗</a><nav class="language" data-i18n-aria="languages" aria-label="Language"><button type="button" data-language="pt" lang="pt-BR" aria-label="Português" aria-pressed="false">PT</button><button type="button" data-language="en" lang="en" aria-label="English" aria-pressed="true">EN</button></nav></div>
+  </header>
+<div class="page">
+<main id="main" class="optical-stage"><div class="field" aria-hidden="true">
+  <svg class="optical-target" viewBox="0 0 800 430" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="trace" x1="0" x2="1" y1="0" y2=".25" gradientUnits="objectBoundingBox">
+        <stop stop-color="#85766f" stop-opacity="0"/>
+        <stop offset=".48" stop-color="#c0b4a0" stop-opacity=".22"/>
+        <stop offset=".78" stop-color="#d8bb88" stop-opacity=".63"/>
+        <stop offset="1" stop-color="#c7ad80" stop-opacity=".14"/>
+      </linearGradient>
+      <path id="trace-path" d="M-35 317C130 314 226 241 337 270S465 362 520 310 561 168 634 159 731 237 833 190"/>
+    </defs>
+    <g fill="none" stroke="url(#trace)" stroke-width="1.17">
+      <use href="#trace-path" y="-60"/><use href="#trace-path" y="-50"/><use href="#trace-path" y="-40"/><use href="#trace-path" y="-30"/><use href="#trace-path" y="-20"/><use href="#trace-path" y="-10"/><use href="#trace-path"/><use href="#trace-path" y="10"/><use href="#trace-path" y="20"/><use href="#trace-path" y="30"/><use href="#trace-path" y="40"/><use href="#trace-path" y="50"/><use href="#trace-path" y="60"/>
+    </g>
+    <circle cx="634" cy="181" r="63" fill="none" stroke="#b7a07d" stroke-opacity=".24" stroke-width="1.12"/>
+    <circle cx="634" cy="181" r="46" fill="none" stroke="#b7a07d" stroke-opacity=".14" stroke-width="1.12"/>
+  </svg>
+</div><div style="position:relative"><span class="meta" data-i18n="meta">RAFAEL BOURIM / OPTICS STUDY</span><h1>Liquid Glass.</h1><p data-i18n="intro">Clear surfaces with computed rounded-edge displacement.</p><section class="panel"><h2 data-i18n="bevel">Optical bevel</h2><p data-i18n="description">Fine lines behind the glass shift at the rim and magnify through its center.</p><div class="controls"><label for="strength"><span data-i18n="strength">Glass strength</span> <output id="value" for="strength">61%</output></label><input id="strength" type="range" min="0" max="140" value="85" aria-valuetext="61%"><div class="strength-labels" aria-hidden="true"><span data-i18n="zero">Off</span><span data-i18n="strong">Strong</span></div></div><button id="compare" class="compare" type="button" aria-pressed="false">Compare without glass</button></section></div></main>
+</div>
+<div class="page-spacer" aria-hidden="true"></div>
+</body>
+</html>
